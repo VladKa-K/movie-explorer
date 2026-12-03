@@ -1,0 +1,27 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+p {
+    margin-block: 0;
+}
+
+.container {
+    width: 100%;
+    max-width: 1472px;
+    margin-inline: auto;
+    padding-inline: 16px;
+}
+
+.c-h1 {
+    color: blueviolet;
+}
