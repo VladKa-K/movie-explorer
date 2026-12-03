@@ -1,0 +1,56 @@
+/* Headlines */
+.headline-lg {
+    font-family: "Alata", sans-serif;
+    font-weight: 400;
+    font-size: 28px;
+    line-height: 1.286;
+}
+
+.headline-md {
+    font-family: "Alata", sans-serif;
+    font-weight: 400;
+    font-size: 22px;
+    line-height: 1.273;
+}
+
+/* Titles */
+.title-md {
+    font-weight: 600;
+    font-size: 16px;
+    line-height: 1.375;
+}
+
+.title-sm {
+    font-weight: 600;
+    font-size: 14px;
+    line-height: 1.428;
+}
+
+/* Body text */
+.body-md {
+    font-size: 15px;
+    line-height: 1.466;
+}
+
+.body-sm {
+    font-size: 13px;
+    line-height: 1.385;
+}
+
+.label-lg {
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 1.428;
+}
+
+.label-sm {
+    font-weight: 500;
+    font-size: 12px;
+    line-height: 1.333;
+}
+
+.mono-sm {
+    font-weight: 500;
+    font-size: 13px;
+    line-height: 1.385; 
+}
