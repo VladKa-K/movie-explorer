@@ -1,4 +1,5 @@
 @import 'typography.css';
+@import 'organisms/o-header.css';
 
 :root {
     /* Colors */
@@ -8,6 +9,8 @@
     --primary-900: #444653;
     --primary-800: #757684;
     --primary-700: #C4C5D5;
+    --primary-400: #F4F2FC;
+    --primary-300: #FBF8FF;
 
 
     --secondary: #00288E;
@@ -22,6 +25,7 @@ body {
     margin: 0;
     font-family: "Instrument Sans", sans-serif;
     font-weight: 400;
+    background-color: var(--primary-300);
 }
 
 h1,
@@ -35,7 +39,7 @@ p {
 
 .container {
     width: 100%;
-    max-width: 1472px;
+    max-width: 1264px;
     margin-inline: auto;
     padding-inline: 16px;
 }

@@ -2,8 +2,12 @@
 .headline-lg {
     font-family: "Alata", sans-serif;
     font-weight: 400;
-    font-size: 28px;
+    font-size: 22px;
     line-height: 1.286;
+
+    @media (min-width: 768px) {
+        font-size: 28px;
+    }
 }
 
 .headline-md {
