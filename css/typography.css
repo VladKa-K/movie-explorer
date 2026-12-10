@@ -1,6 +1,5 @@
 /* Headlines */
 .headline-lg {
-    font-family: "Alata", sans-serif;
     font-weight: 400;
     font-size: 22px;
     line-height: 1.286;
@@ -11,7 +10,6 @@
 }
 
 .headline-md {
-    font-family: "Alata", sans-serif;
     font-weight: 400;
     font-size: 22px;
     line-height: 1.273;
