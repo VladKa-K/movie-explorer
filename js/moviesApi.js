@@ -13,12 +13,20 @@ export function getMovies() {
         }
     })
     .then(response => {
+        if(!response.ok) {
+            throw new Error(`HTTP error: ${response.status}`);
+        }
+
         return response.json();
     })
     .then(resultObj => {
         showResult(resultObj);
         showMovies(resultObj.results);
-        // return resultObj;
+    })
+    .catch(error => {
+        console.error(error.message);
+        
+        throw error;
     });
 
     function showResult(objData) {
