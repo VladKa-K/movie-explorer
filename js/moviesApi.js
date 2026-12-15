@@ -1,5 +1,7 @@
 // import { API_KEY } from "./config.local.js";
 import { API_TOKEN } from "./config.local.js";
+import buildImageUrl from "./buildImageUrl.js";
+console.log(buildImageUrl());
 
 export function getMovies() {
     // const url = `https://api.themoviedb.org/3/discover/movie?api_key=${API_KEY}`;
