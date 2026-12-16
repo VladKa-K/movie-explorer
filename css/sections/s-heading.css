@@ -1,0 +1,7 @@
+.s-heading {
+    padding-top: 16px;
+    
+    @media (min-width: 768px) {
+        padding-top: 24px;
+    }
+}

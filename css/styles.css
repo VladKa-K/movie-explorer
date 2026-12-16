@@ -1,5 +1,15 @@
 @import 'typography.css';
+
+/* Components */
+@import 'components/c-search.css';
+@import 'components/c-select.css';
+
+/* Organisms */
 @import 'organisms/o-header.css';
+
+/* Sections */
+@import 'sections/s-filters.css';
+@import 'sections/s-heading.css';
 
 :root {
     /* Colors */
@@ -15,6 +25,7 @@
 
     --secondary: #00288E;
     --secondary-800: #525C87;
+    --secondary-400: #EFEFFF;
 }
 
 * {

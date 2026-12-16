@@ -2,10 +2,11 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:ital,wght@0,400..700;1,400..700&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/tom-select@2.7.0/dist/css/tom-select.css" rel="stylesheet">
     <title>Movie Explorer</title>
     <meta name="description" content="Discover popular movies, search for your favorites, explore ratings, trailers, cast details, and build your personal movie collection.">
     <link rel="stylesheet" href="css/styles.css">
@@ -37,13 +38,75 @@
 
     <main>
         <div class="container">
-            <h1 class="headline-lg">Movie Explorer</h1>
-            <h2 class="headline-md">Past Lives</h2>
-            <h3 class="title-md">Recommended Movies</h3>
-            <h4 class="title-sm">Greta Lee</h4>
+            <div class="s-heading">
+                <h1 class="headline-lg">Movie Explorer</h1>
+            </div>
+            <div class="s-filters js--filters-box">
+                <div class="s-filters__body">
+                    <div class="s-filters__col s-filters__col--search">
+                        <div class="c-search js--search">
+                            <label class="label-sm" for="catalog-search">Search
+                            </label>
+                            <div class="c-search__input-box">
+                                <input type="search" id="catalog-search" placeholder="Search movies by title..." class="js--search-input">
+                                <button class="c-search__clear-button js--search-clear" type="button" aria-label="Clear search">
+                                    <svg aria-hidden="true">
+                                        <use href="./sprite.svg#icon-cross"></use>
+                                    </svg>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="s-filters__col s-filters__col--filters">
+                        <div class="s-filters__select c-select">
+                            <label class="label-sm" for="select-genre">Genre</label>
+                            <select class="js--select" name="select-genre" id="select-genre">
+                                <option value="All Genres">All Genres</option>
+                                <option value="Drama 1">Drama</option>
+                                <option value="Drama 2">Drama 1</option>
+                                <option value="Drama 3">Drama 2</option>
+                                <option value="Drama 4">Drama 3</option>
+                                <option value="Drama 5">Drama 4</option>
+                                <option value="Drama 6">Drama 5</option>
+                            </select>
+                        </div>
+                        <div class="s-filters__select c-select">
+                            <label class="label-sm" for="select-year">Release Year</label>
+                            <select class="js--select" name="select-year" id="select-year">
+                                <option value="All Years">All Years</option>
+                                <option value="2025">2025</option>
+                                <option value="2024">2024</option>
+                                <option value="2023">2023</option>
+                            </select>
+                        </div>
+                        <div class="s-filters__select c-select">
+                            <label class="label-sm" for="select-sort">Sort by</label>
+                            <select class="js--select" name="select-sort" id="select-sort">
+                                <option value="Rating: High to Low">Rating: High to Low</option>
+                                <option value="Rating: High to Low 1">Rating: High to Low 1</option>
+                                <option value="Rating: High to Low 2">Rating: High to Low 2</option>
+                                <option value="Rating: High to Low 3">Rating: High to Low 3 to Low</option>
+                            </select>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="s-filters__footer">
+                    <div class="s-filters__elements-counter body-sm js--filters-counter">{{4 movies found}}</div>
+                    <button class="s-filters__reset-button label-lg js-filters-reset-button" type="button" aria-label="Clear Filters" disabled>
+                        <svg aria-hidden="true">
+                            <use href="./sprite.svg#icon-clear-filters"></use>
+                        </svg>
+                        <span>Clear Filters</span>
+                    </button>
+                </div>
+            </div>
+
+            <div class="s-catalog"></div>
         </div>
     </main>
 
+    <script src="https://cdn.jsdelivr.net/npm/tom-select@2.7.0/dist/js/tom-select.complete.min.js"></script>
     <script type="module" src="/js/app.js"></script>
 </body>
 </html>
