@@ -1,4 +1,4 @@
-export function customSelect() {
+export default function customSelect() {
     const selects = document.querySelectorAll('.js--select');
 
     selects.forEach(item => {

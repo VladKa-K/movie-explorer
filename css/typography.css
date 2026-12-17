@@ -1,11 +1,11 @@
 /* Headlines */
 .headline-lg {
     font-weight: 400;
-    font-size: 22px;
+    font-size: 32px;
     line-height: 1.286;
 
     @media (min-width: 768px) {
-        font-size: 28px;
+        font-size: 48px;
     }
 }
 
@@ -13,6 +13,10 @@
     font-weight: 400;
     font-size: 22px;
     line-height: 1.273;
+
+    @media (min-width: 768px) {
+        font-size: 32px;
+    }
 }
 
 /* Titles */
@@ -20,29 +24,49 @@
     font-weight: 600;
     font-size: 16px;
     line-height: 1.375;
+
+    @media (min-width: 768px) {
+        font-size: 18px;
+    }
 }
 
 .title-sm {
     font-weight: 600;
     font-size: 14px;
     line-height: 1.428;
+
+    @media (min-width: 768px) {
+        font-size: 16px;
+    }
 }
 
 /* Body text */
 .body-md {
     font-size: 15px;
     line-height: 1.466;
+
+    @media (min-width: 768px) {
+        font-size: 17px;
+    }
 }
 
 .body-sm {
     font-size: 13px;
     line-height: 1.385;
+
+    @media (min-width: 768px) {
+        font-size: 16px;
+    }
 }
 
 .label-lg {
     font-weight: 500;
     font-size: 14px;
     line-height: 1.428;
+
+    @media (min-width: 768px) {
+        font-size: 16px;
+    }
 }
 
 .label-sm {
@@ -50,10 +74,18 @@
     font-size: 12px;
     line-height: 1.333;
     letter-spacing: 0.2px;
+
+    @media (min-width: 768px) {
+        font-size: 14px;
+    }
 }
 
 .mono-sm {
     font-weight: 500;
     font-size: 13px;
     line-height: 1.385; 
+
+    @media (min-width: 768px) {
+        font-size: 16px;
+    }
 }

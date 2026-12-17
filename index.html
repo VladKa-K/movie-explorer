@@ -37,11 +37,13 @@
     </header>
 
     <main>
-        <div class="container">
-            <div class="s-heading">
+        <div class="s-heading">
+            <div class="container">
                 <h1 class="headline-lg">Movie Explorer</h1>
             </div>
-            <div class="s-filters js--filters-box">
+        </div>
+        <section class="s-filters js--filters-box">
+            <div class="container">
                 <div class="s-filters__body">
                     <div class="s-filters__col s-filters__col--search">
                         <div class="c-search js--search">
@@ -90,7 +92,7 @@
                         </div>
                     </div>
                 </div>
-
+    
                 <div class="s-filters__footer">
                     <div class="s-filters__elements-counter body-sm js--filters-counter">{{4 movies found}}</div>
                     <button class="s-filters__reset-button label-lg js-filters-reset-button" type="button" aria-label="Clear Filters" disabled>
@@ -101,11 +103,42 @@
                     </button>
                 </div>
             </div>
+        </section>
 
-            <div class="s-catalog"></div>
-        </div>
+        <section class="s-catalog">
+            <div class="container">
+                <div class="s-catalog__grid js--catalog">
+                </div>
+            </div>
+        </section>
     </main>
 
+    <template class="js--movie-card-temp">
+        <div class="c-card js--movie-card">
+            <div class="c-card__image">
+                <img class="js--movie-card-img" src="" alt="">
+            </div>
+    
+            <div class="c-card__info">
+                <h2 class="c-card__title title-md js--movie-card-title"></h2>
+                <div class="c-card__info-footer">
+                    <div class="c-card__year mono-sm js--movie-card-year"></div>
+                    <div class="c-card__rating">
+                        <svg aria-hidden="true">
+                            <use href="./sprite.svg#icon-star"></use>
+                        </svg>
+                        <div class="c-card__rating-num mono-sm js--movie-card-rating"></div>
+                    </div>
+                </div>
+            </div>
+    
+            <button type="button" class="c-card__favorite" ria-label="Add to favorites">
+                <svg aria-hidden="true">
+                    <use href="./sprite.svg#icon-heart"></use>
+                </svg>
+            </button>
+        </div>
+    </template>
     <script src="https://cdn.jsdelivr.net/npm/tom-select@2.7.0/dist/js/tom-select.complete.min.js"></script>
     <script type="module" src="/js/app.js"></script>
 </body>

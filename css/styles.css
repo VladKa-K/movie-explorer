@@ -3,6 +3,7 @@
 /* Components */
 @import 'components/c-search.css';
 @import 'components/c-select.css';
+@import 'components/c-card.css';
 
 /* Organisms */
 @import 'organisms/o-header.css';
@@ -10,6 +11,7 @@
 /* Sections */
 @import 'sections/s-filters.css';
 @import 'sections/s-heading.css';
+@import 'sections/s-catalog.css';
 
 :root {
     /* Colors */

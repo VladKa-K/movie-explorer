@@ -1,4 +1,4 @@
-export function searchClearButton() {
+export default function searchClearButton() {
     document.querySelectorAll('.js--search').forEach((wrap) => {
         const input = wrap.querySelector('.js--search-input');
         const clearBtn = wrap.querySelector('.js--search-clear');
