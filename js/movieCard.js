@@ -1,7 +1,7 @@
 import buildImageUrl from './buildImageUrl.js';
 
-export default function createCard(movie, cardsWrap) {
-    const card = document.importNode(cardsWrap.content, true);
+export default function createCard(movie, cardTemplate) {
+    const card = document.importNode(cardTemplate.content, true);
     const cardImage = card.querySelector('.js--movie-card-img');
 
     function formatRating(voteAverage, voteCount) {
@@ -15,8 +15,8 @@ export default function createCard(movie, cardsWrap) {
     cardImage.src = buildImageUrl(movie.poster_path);
     cardImage.alt = movie.title;
     card.querySelector('.js--movie-card-title').textContent = movie.title;
-    card.querySelector('.js--movie-card-year').textContent = formatRating(movie.vote_average, movie.vote_count);
-    card.querySelector('.js--movie-card-rating').textContent = movie.vote_average.toFixed(1);
+    card.querySelector('.js--movie-card-year').textContent = movie.release_date ? movie.release_date.slice(0, 4) : '—';
+    card.querySelector('.js--movie-card-rating').textContent = formatRating(movie.vote_average, movie.vote_count);
 
     return card;
 }
