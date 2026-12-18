@@ -114,13 +114,19 @@
     </main>
 
     <template class="js--movie-card-temp">
-        <div class="c-card js--movie-card">
+        <article class="c-card js--movie-card" data-id="">
             <div class="c-card__image">
-                <img class="js--movie-card-img" src="" alt="">
+                <img class="js--movie-card-img">
             </div>
     
             <div class="c-card__info">
-                <h2 class="c-card__title title-md js--movie-card-title"></h2>
+                <h2 class="c-card__title title-md">
+                    <button
+                        type="button"
+                        class="c-card__button js--movie-card-button"
+                        aria-haspopup="dialog"
+                    ></button>
+                </h2>
                 <div class="c-card__info-footer">
                     <div class="c-card__year mono-sm js--movie-card-year"></div>
                     <div class="c-card__rating">
@@ -132,12 +138,12 @@
                 </div>
             </div>
     
-            <button type="button" class="c-card__favorite" ria-label="Add to favorites">
+            <button type="button" class="c-card__favorite" aria-label="Add to favorites">
                 <svg aria-hidden="true">
                     <use href="./sprite.svg#icon-heart"></use>
                 </svg>
             </button>
-        </div>
+        </article>
     </template>
     <script src="https://cdn.jsdelivr.net/npm/tom-select@2.7.0/dist/js/tom-select.complete.min.js"></script>
     <script type="module" src="/js/app.js"></script>

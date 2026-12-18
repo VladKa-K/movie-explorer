@@ -1,8 +1,6 @@
 .c-card {
     border: 1px solid var(--primary-700);
     border-radius: 12px;
-    overflow: hidden;
-    cursor: pointer;
     position: relative;
     display: flex;
     flex-direction: column;
@@ -22,6 +20,7 @@
     overflow: hidden;
     position: relative;
     flex-shrink: 0;
+    border-radius: 12px 12px 0 0;
 
     img {
         width: 100%;
@@ -47,6 +46,35 @@
 
     @media (min-width: 768px) {
         margin-bottom: 10px;
+    }
+}
+
+.c-card__button {
+    cursor: pointer;
+    background-color: transparent;
+    border: none;
+
+    &:before {
+        content: '';
+        position: absolute;
+        width: 100%;
+        height: 100%;
+        left: 0;
+        top: 0;
+        border-radius: 12px;
+    }
+
+    &:focus {
+        outline: none;
+    }
+
+    &:focus-visible {
+
+        &:before {
+            outline: solid;
+            outline-color: var(--secondary);
+            outline-offset: 3.5px;
+        }
     }
 }
 
@@ -91,14 +119,24 @@
     border: 1px solid var(--primary-700);
     border-radius: 100%;
     background-color: var(--white);
-    transition: all 0.3s ease;
+    transition: border-color 0.3s ease, color 0.3s ease;
 
     &:hover {
         border-color: var(--secondary);
 
         svg {
             color: var(--secondary);
-            --heart-fill: var(--secondary);
+        }
+    }
+    
+    &:focus-visible {
+        outline: solid;
+        outline-offset: 3.5px;
+        outline-color: var(--secondary);
+        border-color: var(--secondary);
+
+        svg {
+            color: var(--secondary);
         }
     }
 
@@ -107,16 +145,13 @@
         width: 18px;
         height: 18px;
         flex-shrink: 0;
-        transition: all 0.3s ease;
-
-        * {
-            transition: all 0.3s ease;
-        }
+        transition: color 0.3s ease;
     }
 }
 
 .c-card__favorite.is-active {
     border-color: var(--secondary);
+    background-color: var(--secondary-400);
 
     svg {
         color: var(--secondary);

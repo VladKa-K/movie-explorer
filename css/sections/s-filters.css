@@ -87,16 +87,22 @@
     column-gap: 6px;
     background-color: var(--white);
     cursor: pointer;
-    transition: background-color 0.3s ease, color  0.3s ease;
-
-    &:hover {
-        background-color: var(--secondary);
-        color: var(--white);
-    }
+    transition: background-color 0.3s ease, border-color  0.3s ease;
 
     &[disabled] {
         pointer-events: none;
         cursor: not-allowed;
+    }
+
+    &:hover {
+        background-color: var(--primary-400);
+        border-color: var(--primary-800);
+    }
+
+    &:focus,
+    &:focus-visible {
+        outline-offset: 3.5px;
+        outline-color: var(--secondary);
     }
 
     svg {

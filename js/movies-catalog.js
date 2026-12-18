@@ -1,5 +1,5 @@
-import getMovies from "./moviesApi.js";
-import createCard from "./movieCard.js";
+import getMovies from "./movies-api.js";
+import createCard from "./movie-card.js";
 
 export default async function createCatalog() {
 

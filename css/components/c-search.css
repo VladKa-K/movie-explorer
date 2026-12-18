@@ -67,18 +67,38 @@
         bottom: 12px;
         width: 24px;
         height: 24px;
-        background-color: var(--primary-400);
-        border: none;
+        background-color: var(--white);
+        border: 1px solid var(--primary-700);
         cursor: pointer;
         border-radius: 100%;
         padding: 4px;
-        transition: opacity 0.3s;
+        transition: background-color 0.3s ease, border-color 0.3s ease;
+
+        &:hover {
+            background-color: var(--primary-400);
+            border-color: var(--primary-800);
+
+            svg {
+                color: var(--primary);
+            }
+        }
+
+        &:focus,
+        &:focus-visible {
+            outline-offset: 3.5px;
+            outline-color: var(--secondary);
+        }
 
         svg {
             width: 16px;
             height: 16px;
             color: var(--primary-900);
             padding: 3px;
+            position: absolute;
+            left: 50%;
+            top: 50%;
+            transform: translate(-50%, -50%);
+            transition: color 0.3s ease;
         }
     }
 }
